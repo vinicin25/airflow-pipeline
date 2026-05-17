@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.db
+.env
+venv/
+.venv/
+.pytest_cache/
+data/*.csv
+logs/
+airflow.cfg
+webserver_config.py
